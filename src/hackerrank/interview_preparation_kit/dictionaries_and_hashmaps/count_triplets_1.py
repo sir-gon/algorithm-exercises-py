@@ -34,3 +34,20 @@ def countTriplets(arr: list[int], ratio: int) -> int:
         b_counter[i] += 1
 
     return triplets
+
+
+def countTripletsProgressive(arr: list[int], ratio: int) -> int:
+    potential_twos = Counter()
+    potential_threes = Counter()
+    counter: int = 0
+
+    for i in arr:
+        if i in potential_threes:
+            counter += potential_threes[i]
+
+        if i in potential_twos:
+            potential_threes[i * ratio] += potential_twos[i]
+
+        potential_twos[i * ratio] += 1
+
+    return counter
