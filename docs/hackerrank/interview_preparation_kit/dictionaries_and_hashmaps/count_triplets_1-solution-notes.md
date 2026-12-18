@@ -104,7 +104,7 @@ def count_triplets_doenst_work_with_unsorted_input(arr: list[int], r: int) -> in
     return count
 ```
 
-## Working solution
+## Working solution: center based O(n)
 
 This solution in O(N), is based on considering that each
 number analyzed is in the center of the triplet and asks
@@ -112,3 +112,37 @@ number analyzed is in the center of the triplet and asks
 right to calculate how many possible triplets are formed.
 
 - Source: [Hackerrank - Count Triplets Solution](https://www.thepoorcoder.com/hackerrank-count-triplets-solution/)
+
+## Alternative solution: Progressive triplet construction O(n)
+
+The Progressive algorithm counts triplets in a single pass by maintaining two
+hash maps that track partially constructed sequences. `potential_twos` stores
+the number of elements that can become the first element of a triplet, while
+`potential_threes` stores the number of pairs waiting for their final element.
+For each item, the algorithm first completes existing triplets, then extends
+existing pairs into new pairs, and finally registers the current item as the
+beginning of future pairs.
+
+The order of these operations is essential: it ensures that the current element
+is never reused in multiple positions of the same triplet, preserving the
+original index ordering (i < j < k). This approach avoids a preliminary
+frequency-counting pass and does not require division, achieving expected O(n)
+time complexity and O(u) space complexity, where u is the number of distinct
+keys stored in the hash maps.
+
+## Algorithm Comparison
+
+Both algorithms achieve expected O(n) time complexity and O(u) space complexity,
+but use different strategies to count valid triplets. The Center-Based approach
+considers each element as the middle element of a triplet, combining the
+frequencies of matching values on its left and right. The Progressive approach
+instead builds partial sequences incrementally, counting completed triplets as
+it traverses the input.
+
+The main difference is how each algorithm manages sequence relationships:
+Center-Based relies on knowing the frequencies on both sides of the current
+element, requiring an initial counting pass, while Progressive maintains the
+state of incomplete sequences in a single pass. Progressive also avoids integer
+division, but a single pass does not necessarily guarantee better runtime
+performance. Both approaches are linear and offer different trade-offs in terms
+of algorithmic structure and readability.
