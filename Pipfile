@@ -6,7 +6,7 @@ name = "pypi"
 [packages]
 
 [dev-packages]
-autopep8 = "==2.3.2"
+autopep8 = "==2.4.0"
 coverage = "==7.18.0"
 flake8 = "==7.5.0"
 pycodestyle = "==2.15.0"

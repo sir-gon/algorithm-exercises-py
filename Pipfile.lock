@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "d49e9e7b1e529c451e0a68ca79b928664c1fe99bea130e722c2080169db211af"
+            "sha256": "1ec382e63253248a455909329640949ce17d948c9aafad0d694d2fc08ebd56ba"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -25,12 +25,12 @@
         },
         "autopep8": {
             "hashes": [
-                "sha256:89440a4f969197b69a995e4ce0661b031f455a9f776d2c5ba3dbd83466931758",
-                "sha256:ce8ad498672c845a0c3de2629c15b635ec2b05ef8177a6e7c91c74f3e9b51128"
+                "sha256:20c0468256613ef38cee0e6555bc562380bff1251eb215d02d63c82ed7516daa",
+                "sha256:d0ee920c349939c0e8b4df38ac78dd61443d918cf6156d4da0815f9e0e702210"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.9'",
-            "version": "==2.3.2"
+            "markers": "python_version >= '3.11'",
+            "version": "==2.4.0"
         },
         "coverage": {
             "extras": [
@@ -296,11 +296,11 @@
         },
         "pygments": {
             "hashes": [
-                "sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
-                "sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
+                "sha256:25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6",
+                "sha256:53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d"
             ],
             "markers": "python_version >= '3.9'",
-            "version": "==2.21.0"
+            "version": "==2.21.1"
         },
         "pylint": {
             "hashes": [
